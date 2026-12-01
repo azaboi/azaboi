@@ -5,7 +5,7 @@
 
 <!-- Typing SVG -->
 <a href="https://github.com/azaboi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Bahodir+(azaboi);Building+automation+bots+%26+FastAPI+services;Android+%26+iOS+mirroring+%E2%80%A2+CS+1.6+dedicated+servers" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Azamatjon+(azaboi);Building+automation+bots+%26+FastAPI+services;Android+%26+iOS+mirroring+%E2%80%A2+CS+1.6+dedicated+servers" alt="Typing SVG" />
 </a>
 
 </div>
@@ -15,7 +15,7 @@
 ### `>_` System Profile
 
 ```yaml
-user: azaboi (Bahodir)
+user: azaboi (Azamatjon)
 location: Uzbekistan 🇺🇿
 focus:
   - Browser & Chat Automation (Python / Selenium)
